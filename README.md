@@ -6,14 +6,15 @@
 
 Creando soluciones web simples, funcionales y de calidad — aprendiendo cada día entre pruebas de software, desarrollo y Machine Learning.
 
-<br>
-
-https://img.shields.io/badge/Portafolio-0f172a?style=for-the-badge&logo=githubpages&logoColor=7dd3fc]](https://mindan2.github.io)
-[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white]](https://instagram.com/mindan_2)
-[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white]](mailto:crespoguevara29@gmail.com
-
-</div>
-
+<a href="https://mindan2.github.io">
+  <img src="https://img.shields.io/badge/Portafolio-0f172a?style=for-the-badge&logo=githubpages&logoColor=7dd3fc" alt="Portafolio" />
+</a>
+<a href="https://instagram.com/mindan_2">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="mailto:crespoguevara29@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 ---
 
 ### 💫 Sobre mí
@@ -61,6 +62,5 @@ https://img.shields.io/badge/Portafolio-0f172a?style=for-the-badge&logo=githubpa
 
 <br><br>
 
-[https://komarev.com/ghpvc/?username=mindan2&label=Visitas&color=38bdf8&style=flat-square]
-
+<img src="https://komarev.com/ghpvc/?username=mindan2&label=Visitas&color=38bdf8&style=flat-square" alt="Visitas al perfil" />
 </div>
