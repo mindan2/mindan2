@@ -25,29 +25,27 @@ https://img.shields.io/badge/Portafolio-0f172a?style=for-the-badge&logo=githubpa
 - 🌐 Puedes ver mi trabajo en **[mindan2.github.io](https://mindan2.github.io)**.
 
 ---
-
 ### 💻 Stack Tecnológico
 
 <div align="center">
 
-**Desarrollo Web**  
-[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white]
-[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white]
-[https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E]
+<p><strong>Desarrollo Web</strong></p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
 
-**Lenguajes y Datos**  
-[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white]
-[https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54]
-[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white]
+<p><strong>Lenguajes y Datos</strong></p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 
-**Infraestructura y Herramientas**  
-[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white]
-[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white]
-[https://img.shields.io/badge/Apache-D42029?style=for-the-badge&logo=apache&logoColor=white]
-[https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white]
+<p><strong>Infraestructura y Herramientas</strong></p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Apache-D42029?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
+<img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
 
 </div>
-
 ---
 
 ### 📊 Estadísticas de GitHub
