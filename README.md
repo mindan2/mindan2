@@ -8,9 +8,9 @@ Creando soluciones web simples, funcionales y de calidad â€” aprendiendo cada dÃ
 
 <br>
 
-[[https://img.shields.io/badge/Portafolio-0f172a?style=for-the-badge&logo=githubpages&logoColor=7dd3fc]](https://mindan2.github.io)
-[[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white]](https://instagram.com/mindan_2)
-[[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white]](mailto:crespoguevara29@gmail.com)
+https://img.shields.io/badge/Portafolio-0f172a?style=for-the-badge&logo=githubpages&logoColor=7dd3fc]](https://mindan2.github.io)
+[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white]](https://instagram.com/mindan_2)
+[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white]](mailto:crespoguevara29@gmail.com
 
 </div>
 
